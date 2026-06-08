@@ -1,0 +1,41 @@
+﻿<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>太陽星座別 月星座12通りまとめ検索</title>
+<style>
+:root{--ink:#24211f;--muted:#6c6660;--line:#d9d4cc;--bg:#faf8f3;--panel:#fff;--accent:#1f6f67;--soft:#eef5f3;--warm:#f6eee8}*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink)}header{padding:28px clamp(16px,4vw,44px) 18px;background:#fffdf8;border-bottom:1px solid var(--line)}h1{margin:0 0 10px;font-size:clamp(24px,3vw,34px);letter-spacing:0;line-height:1.25}.lead{margin:0;color:var(--muted);line-height:1.7;max-width:860px}.controls{display:grid;grid-template-columns:minmax(180px,320px);gap:14px;align-items:end;padding:18px clamp(16px,4vw,44px);background:var(--panel);border-bottom:1px solid var(--line)}label{display:grid;gap:6px;color:var(--muted);font-size:13px}select{width:100%;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);padding:12px 13px;font:inherit}.link-button{border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:8px;padding:11px 14px;font:inherit;text-decoration:none;cursor:pointer;white-space:nowrap;text-align:center}main{padding:22px clamp(16px,4vw,44px) 48px}.result{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px;display:grid;gap:14px;max-width:980px}.eyebrow{color:var(--accent);font-size:13px;font-weight:700}.result h2{margin:0;font-size:clamp(20px,2.4vw,28px);line-height:1.35;letter-spacing:0}.meta{display:flex;flex-wrap:wrap;gap:8px;color:var(--muted);font-size:13px}.pill{display:inline-flex;border-radius:999px;background:var(--warm);color:#7b3f21;padding:4px 9px}.excerpt{margin:0;color:#3b3733;line-height:1.75;white-space:pre-line;overflow-wrap:anywhere}.note{margin:0;color:var(--muted);font-size:13px;line-height:1.7}.actions{display:flex;flex-wrap:wrap;gap:10px}.all-list{margin-top:20px;max-width:980px}.all-list h3{font-size:16px;margin:0 0 10px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px;text-decoration:none;color:var(--ink);display:grid;gap:5px}.card strong{color:var(--accent)}.card span{font-size:12px;color:var(--muted);line-height:1.5}@media(max-width:760px){.controls{grid-template-columns:1fr;padding:16px}.actions>*{flex:1}main{padding:16px 10px 36px}.result{padding:16px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>太陽星座別 月星座12通りまとめ検索</h1>
+  <p class="lead">太陽星座を選ぶと、その星座の月星座12通りまとめ記事が表示されます。記事を開いたら、ご自身の月星座の項目をご覧ください。</p>
+</header>
+<section class="controls">
+  <label>太陽星座<select id="sunSelect"></select></label>
+</section>
+<main>
+  <section class="result" id="result"></section>
+  <section class="all-list">
+    <h3>太陽星座別の記事一覧</h3>
+    <div class="grid" id="allList"></div>
+  </section>
+</main>
+<script>
+const articles = [{"sun":"太陽牡羊座","title":"太陽牡羊座×月星座12通り｜あなたの「安心のかたち」はどこにある？","date":"2025-10-02 09:38","url":"https://note.com/yuki906/n/n23cdb0d04bda","chars":"5259","excerpt":"太陽牡羊座なのに、\nいつも前向きでいられるわけではない。\n動きたい気持ちはあるのに、\nふと心が立ち止まるときがある。\nそんなふうに感じたことはありませんか？\n太陽星座は、外に向かって育っていく自分。\n月星座は、心がほっとする場所。\n太陽星座だけでは見えにくい\n「安心のかたち」や「心の落ち着き方」を教えてくれるのが、月星"},{"sun":"太陽牡牛座","title":"太陽牡牛座×月星座12通り｜あなたの「安心のかたち」はどこにある？","date":"2025-10-02 09:43","url":"https://note.com/yuki906/n/n616f9207e7a4","chars":"4291","excerpt":"太陽牡牛座なのに、\nなぜか自分の気持ちがよくわからない。\n落ち着いているはずなのに、\n心がざわつくときがある。\nそんなふうに感じたことはありませんか？\n太陽星座は、外に向かって育っていく自分。\n月星座は、心がほっとする場所。\n太陽星座だけでは見えにくい\n「安心のかたち」や「心の落ち着き方」を教えてくれるのが、月星座です"},{"sun":"太陽双子座","title":"太陽双子座×月星座12通り｜あなたの「安心のかたち」はどこにある？","date":"2025-10-02 09:46","url":"https://note.com/yuki906/n/nfd203199cf7b","chars":"5224","excerpt":"太陽双子座なのに、\nいつも軽やかでいられるわけではない。\n人と話すのは好きだけれど、\nふと心が疲れてしまうときがある。\nそんなふうに感じたことはありませんか？\n太陽星座は、外に向かって育っていく自分。\n月星座は、心がほっとする場所。\n太陽星座だけでは見えにくい\n「安心のかたち」や「心の落ち着き方」を教えてくれるのが、月"},{"sun":"太陽蟹座","title":"太陽蟹座×月星座12通り｜あなたの「安心のかたち」はどこにある？","date":"2025-10-02 09:49","url":"https://note.com/yuki906/n/nb8b4174f5cb4","chars":"5115","excerpt":"太陽蟹座なのに、\nいつもやさしく受け止められるわけではない。\n人を大切にしたい気持ちはあるのに、\nふと心が疲れてしまうときがある。\nそんなふうに感じたことはありませんか？\n太陽星座は、外に向かって育っていく自分。\n月星座は、心がほっとする場所。\n太陽星座だけでは見えにくい\n「安心のかたち」や「心の落ち着き方」を教えてく"},{"sun":"太陽獅子座","title":"太陽獅子座×月星座12通り｜あなたの「安心のかたち」はどこにある？","date":"2025-10-02 09:52","url":"https://note.com/yuki906/n/n76fc90030274","chars":"5325","excerpt":"太陽獅子座なのに、\nいつも自信満々でいられるわけではない。\n人前では明るくふるまえるのに、\nふと心がしぼんでしまうときがある。\nそんなふうに感じたことはありませんか？\n太陽星座は、外に向かって育っていく自分。\n月星座は、心がほっとする場所。\n太陽星座だけでは見えにくい\n「安心のかたち」や「心の落ち着き方」を教えてくれる"},{"sun":"太陽乙女座","title":"太陽乙女座×月星座12通り｜あなたの「安心のかたち」はどこにある？","date":"2025-10-02 10:19","url":"https://note.com/yuki906/n/ne963ad1231bf","chars":"4879","excerpt":"太陽乙女座なのに、\nいつもきちんとしていられるわけではない。\n整えたい気持ちはあるのに、\nふと心が散らかってしまうときがある。\nそんなふうに感じたことはありませんか？\n太陽星座は、外に向かって育っていく自分。\n月星座は、心がほっとする場所。\n太陽星座だけでは見えにくい\n「安心のかたち」や「心の落ち着き方」を教えてくれる"},{"sun":"太陽天秤座","title":"太陽天秤座×月星座12通り｜あなたの「安心のかたち」はどこにある？","date":"2025-10-02 10:22","url":"https://note.com/yuki906/n/n40a69f9160fa","chars":"5121","excerpt":"太陽天秤座なのに、\nいつも人に合わせられるわけではない。\nバランスを大切にしたいのに、\nふと心の中で迷ってしまうときがある。\nそんなふうに感じたことはありませんか？\n太陽星座は、外に向かって育っていく自分。\n月星座は、心がほっとする場所。\n太陽星座だけでは見えにくい\n「安心のかたち」や「心の落ち着き方」を教えてくれるの"},{"sun":"太陽蠍座","title":"太陽蠍座×月星座12通り｜あなたの「安心のかたち」はどこにある？","date":"2025-10-02 10:26","url":"https://note.com/yuki906/n/nbb38aeb30707","chars":"5355","excerpt":"太陽蠍座なのに、\nいつも強くいられるわけではない。\n深く向き合いたい気持ちはあるのに、\nふと心を閉じたくなるときがある。\nそんなふうに感じたことはありませんか？\n太陽星座は、外に向かって育っていく自分。\n月星座は、心がほっとする場所。\n太陽星座だけでは見えにくい\n「安心のかたち」や「心の落ち着き方」を教えてくれるのが、"},{"sun":"太陽射手座","title":"太陽射手座×月星座12通り｜あなたの「安心のかたち」はどこにある？","date":"2025-10-02 10:29","url":"https://note.com/yuki906/n/n8d59d3beda9f","chars":"5304","excerpt":"太陽射手座なのに、\nいつも自由に前向きでいられるわけではない。\n広い世界を見たい気持ちはあるのに、\nふと心が落ち着かなくなるときがある。\nそんなふうに感じたことはありませんか？\n太陽星座は、外に向かって育っていく自分。\n月星座は、心がほっとする場所。\n太陽星座だけでは見えにくい\n「安心のかたち」や「心の落ち着き方」を教"},{"sun":"太陽山羊座","title":"太陽山羊座×月星座12通り｜あなたの「安心のかたち」はどこにある？","date":"2025-10-02 10:32","url":"https://note.com/yuki906/n/nf8ff322e6f7d","chars":"4863","excerpt":"太陽山羊座なのに、\nいつも強くしっかりしていられるわけではない。\nちゃんとしたい気持ちはあるのに、\nふと心が疲れてしまうときがある。\nそんなふうに感じたことはありませんか？\n太陽星座は、外に向かって育っていく自分。\n月星座は、心がほっとする場所。\n太陽星座だけでは見えにくい\n「安心のかたち」や「心の落ち着き方」を教えて"},{"sun":"太陽水瓶座","title":"太陽水瓶座×月星座12通り｜あなたの「安心のかたち」はどこにある？","date":"2025-10-02 10:35","url":"https://note.com/yuki906/n/n6d67f26bf85c","chars":"5311","excerpt":"太陽水瓶座なのに、\nいつも自由でいられるわけではない。\n自分らしくいたい気持ちはあるのに、\nふと人との距離感に迷うときがある。\nそんなふうに感じたことはありませんか？\n太陽星座は、外に向かって育っていく自分。\n月星座は、心がほっとする場所。\n太陽星座だけでは見えにくい\n「安心のかたち」や「心の落ち着き方」を教えてくれる"},{"sun":"太陽魚座","title":"太陽魚座×月星座12通り｜あなたの「安心のかたち」はどこにある？","date":"2025-10-02 10:38","url":"https://note.com/yuki906/n/nd4c6648601d9","chars":"5187","excerpt":"太陽魚座なのに、\nいつもやさしく受けとめられるわけではない。\n人の気持ちに寄り添いたいのに、\nふと心がいっぱいになってしまうときがある。\nそんなふうに感じたことはありませんか？\n太陽星座は、外に向かって育っていく自分。\n月星座は、心がほっとする場所。\n太陽星座だけでは見えにくい\n「安心のかたち」や「心の落ち着き方」を教"}];
+const sunSelect = document.getElementById('sunSelect');
+const result = document.getElementById('result');
+const allList = document.getElementById('allList');
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function fillSelects(){sunSelect.innerHTML=articles.map(a=>'<option value="'+esc(a.sun)+'">'+esc(a.sun)+'</option>').join('')}
+function render(){const selectedSun=sunSelect.value;const article=articles.find(a=>a.sun===selectedSun)||articles[0];result.innerHTML='<div class="eyebrow">'+esc(selectedSun)+' の月星座12通りまとめ</div><h2>'+esc(article.title)+'</h2><div class="meta"><span class="pill">'+esc(article.sun)+'</span><span>'+esc(article.date)+'</span><span>'+Number(article.chars||0).toLocaleString('ja-JP')+' 文字</span></div><p class="excerpt">'+esc(article.excerpt)+'</p><p class="note">この記事内のご自身の月星座の項目をご覧ください。</p><div class="actions"><a class="link-button" href="'+esc(article.url)+'" target="_blank" rel="noopener">note記事を開く</a></div>'}
+function renderList(){allList.innerHTML=articles.map(a=>'<a class="card" href="'+esc(a.url)+'" target="_blank" rel="noopener"><strong>'+esc(a.sun)+'</strong><span>'+esc(a.title)+'</span></a>').join('')}
+sunSelect.addEventListener('change',render);fillSelects();render();renderList();
+</script>
+</body>
+</html>
+
+
+
